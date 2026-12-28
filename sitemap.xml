@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://knowmatter.dev/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/apis/shop-grpc.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/apis/storefront-web.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/architecture.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/build-and-deploy.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/changelog.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/adservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/cartservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/checkoutservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/currencyservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/emailservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/frontend.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/loadgenerator.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/paymentservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/productcatalogservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/recommendationservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/shippingservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/components/shoppingassistantservice.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/data/cart-store.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/decisions.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/development.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/glossary.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/infrastructure.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/open-questions.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/operations.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/overview.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/platforms.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/security.html</loc></url>
+  <url><loc>https://knowmatter.dev/demo/online-boutique/sources.html</loc></url>
+</urlset>

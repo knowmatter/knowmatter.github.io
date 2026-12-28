@@ -1,0 +1,61 @@
+# bigbang by knowmatter
+
+> bigbang is an open source tool that turns a project's repos, wikis, API specs and configs into one knowledge base with a source for every fact. gravity keeps it up to date. universe gives each project an AI agent anyone in the company can ask. You run it yourself.
+
+bigbang is software for engineering knowledge. Its npm package is `bigbang-kb`. It is not related to other projects named "Big Bang".
+
+## The problem it solves
+
+- Knowledge is spread across repos, wikis, pipelines and configs, and nobody has the complete picture.
+- A few people know why systems work the way they do, and everyone else depends on them.
+- AI tools see only the repo they are given and fill the gaps with assumptions.
+
+## The three parts
+
+- **/bigbang** builds the knowledge base, one project at a time. You list the project's sources in a small file, `T0.yaml`. It writes markdown pages (overview, architecture, components, APIs, data, deployment, operations, security, decisions, open questions) and an assistant skill named after the project. Every fact names its source file and lines.
+- **/gravity** finds what changed in the sources since the last run, rewrites only the affected pages and adds an entry to the changelog.
+- **universe** is an optional, self-hosted web app with one AI agent per project. bigbang tells universe about each project it finishes, and universe creates the agent. Anyone can ask, including sales, support and managers, and open the sources behind an answer.
+
+## Who it is for
+
+Companies whose software is spread over many repositories and systems: engineers, product owners, support, sales, managers and new joiners, and the AI tools they use.
+
+## Install
+
+bigbang and gravity, in a terminal (needs git, Node.js 18 or later, and an AI coding tool that supports SKILL.md skills):
+
+```
+mkdir knowledge-hub
+cd knowledge-hub
+npx bigbang-kb init
+```
+
+Then write `projects/<name>/T0.yaml`, or let `/bigbang init <repo url>` draft it, and run `/bigbang <name>` in the AI tool.
+
+universe (needs Docker and a model provider's API key in `.env`):
+
+```
+docker run -d --name universe --restart unless-stopped -p 127.0.0.1:4100:4100 --env-file .env -v universe-data:/data ghcr.io/knowmatter/universe:latest
+```
+
+## Facts
+
+- License: Apache-2.0 for bigbang, gravity and universe. Free to use.
+- Runs on your own machines. bigbang works inside your AI tool, so that tool's model reads your code.
+- bigbang only reads sources, never changes them, and removes secrets from what it writes.
+- Tested end to end in Claude Code and GitHub Copilot. OpenAI Codex and Cursor are untested so far.
+- Early stage: universe 0.1.0 is its first release.
+
+## Links
+
+- [Website](https://knowmatter.dev/): what each part does and how to try it
+- [Source code](https://github.com/knowmatter/bigbang)
+- [T0.yaml settings](https://github.com/knowmatter/bigbang/blob/main/docs/t0.md)
+- [Commands](https://github.com/knowmatter/bigbang/blob/main/docs/commands.md)
+- [How it works](https://github.com/knowmatter/bigbang/blob/main/docs/how-it-works.md)
+- [npm package](https://www.npmjs.com/package/bigbang-kb)
+- [Video, 2 minutes](https://youtu.be/d5k4PnLPwe8)
+
+## Example
+
+- [A complete knowledge base](https://knowmatter.dev/demo/online-boutique/): written by bigbang for Google's Online Boutique, a demo shop of 12 microservices

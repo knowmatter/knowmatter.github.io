@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bigbang by knowmatter: a cited knowledge base from your code</title>
+<meta name="description" content="bigbang is an open source tool that turns a project's repos, wikis, API specs and configs into one knowledge base with a source for every fact. gravity keeps it up to date. universe gives each project an AI agent anyone in the company can ask. You run it yourself.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://knowmatter.dev/">
+<link rel="alternate" type="text/plain" href="https://knowmatter.dev/llms.txt" title="Summary for AI tools">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#181e24">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="knowmatter">
+<meta property="og:title" content="knowmatter: The answers are in your code. Let the whole company ask">
+<meta property="og:description" content="A cited knowledge base from your repos, docs and configs, and an AI agent for every project. Open source, and you run it yourself.">
+<meta property="og:url" content="https://knowmatter.dev/">
+<meta property="og:image" content="https://knowmatter.dev/assets/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="knowmatter: /bigbang writes a knowledge base with sources, /gravity keeps it up to date, universe lets anyone ask in the browser">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="knowmatter: The answers are in your code. Let the whole company ask">
+<meta name="twitter:description" content="A cited knowledge base from your repos, docs and configs, and an AI agent for every project. Open source, and you run it yourself.">
+<meta name="twitter:image" content="https://knowmatter.dev/assets/og.png">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://knowmatter.dev/#org",
+   "name": "knowmatter",
+   "url": "https://knowmatter.dev/",
+   "logo": "https://knowmatter.dev/assets/og.png",
+   "sameAs": [
+    "https://github.com/knowmatter",
+    "https://www.npmjs.com/package/bigbang-kb",
+    "https://www.youtube.com/@bigbangkbdeveloper"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://knowmatter.dev/#site",
+   "name": "knowmatter",
+   "url": "https://knowmatter.dev/",
+   "inLanguage": "en",
+   "description": "bigbang is an open source tool that turns a project's repos, wikis, API specs and configs into one knowledge base with a source for every fact. gravity keeps it up to date. universe gives each project an AI agent anyone in the company can ask. You run it yourself.",
+   "publisher": {
+    "@id": "https://knowmatter.dev/#org"
+   }
+  },
+  {
+   "@type": [
+    "SoftwareApplication",
+    "SoftwareSourceCode"
+   ],
+   "@id": "https://knowmatter.dev/#bigbang-app",
+   "name": "bigbang",
+   "alternateName": [
+    "bigbang-kb",
+    "knowmatter bigbang"
+   ],
+   "url": "https://knowmatter.dev/#bigbang",
+   "description": "Agent skills that run inside an AI coding tool. /bigbang reads one project's repos, wikis, API specs, pipelines and configs and writes a markdown knowledge base in which every fact names its source file and lines, plus an assistant skill named after the project. /gravity finds what changed and updates the affected pages.",
+   "applicationCategory": "DeveloperApplication",
+   "operatingSystem": "Windows, macOS, Linux",
+   "softwareRequirements": "An AI coding tool that supports SKILL.md skills, git, Node.js 18 or later",
+   "featureList": [
+    "Builds a knowledge base from many repositories, wikis, API specs, pipelines and configs",
+    "Cites the source file and lines for every fact",
+    "Creates an assistant for each project",
+    "Lists open questions and contradictions between sources",
+    "Updates only the pages affected by a change",
+    "Publishes each project to universe"
+   ],
+   "keywords": "knowledge base, engineering documentation, AI agent, agent skills, codebase context, Claude Code, GitHub Copilot, self-hosted, open source",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "codeRepository": "https://github.com/knowmatter/bigbang",
+   "downloadUrl": "https://www.npmjs.com/package/bigbang-kb",
+   "image": "https://knowmatter.dev/assets/og.png",
+   "author": {
+    "@id": "https://knowmatter.dev/#org"
+   },
+   "publisher": {
+    "@id": "https://knowmatter.dev/#org"
+   },
+   "subjectOf": {
+    "@type": "VideoObject",
+    "name": "bigbang + universe: fix your company's knowledge base",
+    "description": "bigbang and universe in two minutes, from install to asking a project's agent.",
+    "url": "https://www.youtube.com/watch?v=d5k4PnLPwe8",
+    "embedUrl": "https://www.youtube.com/embed/d5k4PnLPwe8",
+    "thumbnailUrl": "https://i.ytimg.com/vi/d5k4PnLPwe8/hqdefault.jpg",
+    "uploadDate": "2026-12-23T22:42:06+00:00",
+    "duration": "PT1M50S"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://knowmatter.dev/#universe-app",
+   "name": "universe",
+   "alternateName": "knowmatter universe",
+   "url": "https://knowmatter.dev/#universe",
+   "description": "A self-hosted web app with one AI agent per project. When bigbang finishes a project it publishes the knowledge base to universe, which creates that project's agent. Anyone in the company can ask it questions in the browser and open the sources behind each answer.",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Any system that runs Docker",
+   "softwareRequirements": "Docker and an API key from a model provider, or a local model through Ollama",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://knowmatter.dev/#org"
+   }
+  }
+ ]
+}
+</script>
+<link rel="preload" href="assets/fonts/RobotoMono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = "js";</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="page">
+    <a class="logo" href="#about">knowmatter</a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#try-bigbang">Try bigbang</a>
+      <a href="#try-universe">Try universe</a>
+      <a href="#github">GitHub</a>
+    </nav>
+    <a class="oss" href="#github"><b>open source</b><span> Apache-2.0</span></a>
+  </div>
+</header>
+
+<main class="page">
+
+<div class="panel on" id="about">
+  <h1><span>Your company is growing.</span> <span class="caret">So are its knowledge black holes.</span></h1>
+
+  <p class="lede">The bigger it gets, the harder it is to see how everything fits together.</p>
+
+  <dl class="holes">
+    <div><dt>Knowledge is everywhere. Context is nowhere.</dt><dd>Your systems are described across repos, wikis, pipelines and configs. Nobody has the complete picture.</dd></div>
+    <div><dt>Critical knowledge lives in a few heads.</dt><dd>One person knows why a system works the way it does. Everyone else depends on them.</dd></div>
+    <div><dt>Your AI sees fragments and guesses the rest.</dt><dd>It understands the repo you give it. Without the wider context, it fills the gaps with assumptions.</dd></div>
+  </dl>
+
+  <h2 class="answer">bigbang connects the dots.</h2>
+  <p>It builds a shared knowledge base of your systems, with a source for every fact. Your people and your AI get the same context.</p>
+
+  <dl class="names">
+    <div><dt><a href="#bigbang">/bigbang</a></dt><dd>Reads your project's repos, docs and configs, and writes a knowledge base. Every fact names the file and lines it came from.</dd></div>
+    <div><dt><a href="#gravity">/gravity</a></dt><dd>Keeps that knowledge base up to date when the code changes.</dd></div>
+    <div><dt><a href="#universe">universe</a></dt><dd>A web app where every project has its own expert agent. Anyone in the company can pick a project and ask: sales, support, managers, engineers.</dd></div>
+  </dl>
+
+  <section class="part" aria-labelledby="h-fit">
+    <div>
+      <h2 id="h-fit"><b>How</b> it fits</h2>
+      <p>/bigbang and /gravity run inside the AI coding tool you already use. They read whatever describes your project, including pipelines, database schemas and infrastructure.</p>
+      <p>universe is a web app you host yourself. It's optional: /bigbang and /gravity work without it.</p>
+    </div>
+    <div class="win">
+      <div class="name">how-it-fits.txt</div>
+<pre class="map" tabindex="0" role="img" aria-label="Your repos, docs, wikis, API specs, configs and other sources go into /bigbang, which writes a knowledge base. /gravity updates it. The knowledge base feeds your AI tool, where you ask /my-project, and universe, where anyone asks in the browser.">
+repos  docs  wikis  API specs  configs  etc.
+<i>  |      |     |        |         |       |
+  +------+-----+--------+---------+-------+
+               |</i>
+           <b>/bigbang</b>
+<i>               |
+               v</i>
+        knowledge base  <i>&lt;--</i>  <b>/gravity</b>
+<i>          |         |
+          v         v</i>
+ your AI tool    <b>universe</b>
+ <i>/my-project     in the browser</i>
+</pre>
+    </div>
+  </section>
+
+  <section class="part" id="bigbang" aria-labelledby="h-bigbang">
+    <div>
+      <h2 id="h-bigbang"><b>/bigbang</b> builds it</h2>
+      <p>One project at a time. Pick a project, and /bigbang turns its scattered sources into one knowledge base you can check. Then pick the next.</p>
+      <dl class="facts">
+        <dt>It reads</dt><dd>The sources you list for that project in a small file, T0.yaml: repos, wikis, API specs, pipelines, configs.</dd>
+        <dt>You get</dt><dd>That project's knowledge base in markdown, and an assistant named after it, such as <span class="nb">/my-project</span>.</dd>
+      </dl>
+    </div>
+    <div>
+      <div class="win">
+        <div class="name">projects/online-boutique/</div>
+<pre tabindex="0"><code><i>|-- </i>T0.yaml                  <i># your list of sources</i>
+<i>|-- </i>knowledgebase/
+<i>|   |-- </i>overview.md          <i># what it does, in plain words</i>
+<i>|   |-- </i>architecture.md      <i># how the parts fit together</i>
+<i>|   |-- </i>components/          <i># a page for each service</i>
+<i>|   |-- </i>apis/
+<i>|   |-- </i>data/
+<i>|   |-- </i>build-and-deploy.md
+<i>|   |-- </i>infrastructure.md
+<i>|   |-- </i>operations.md
+<i>|   |-- </i>security.md
+<i>|   |-- </i>decisions.md
+<i>|   |-- </i>open-questions.md    <i># gaps and contradictions</i>
+<i>|   `-- </i>changelog.md         <i># what changed, and when</i>
+<i>`-- </i>skills/online-boutique/  <i># the assistant</i></code></pre>
+      </div>
+      <p>Every fact in these pages names its source: <a class="cite" href="https://github.com/GoogleCloudPlatform/microservices-demo/blob/d2e4dbd/src/shippingservice/quote.go#L34-L39">[microservices-demo:src/shippingservice/quote.go#L34-L39]</a></p>
+      <p>This is what bigbang wrote for Google's Online Boutique, a demo shop of 12 microservices. <a href="demo/online-boutique/">Read all of it</a></p>
+    </div>
+  </section>
+
+  <section class="part" id="gravity" aria-labelledby="h-gravity">
+    <div>
+      <h2 id="h-gravity"><b>/gravity</b> keeps it true</h2>
+      <p>Documentation goes stale. /gravity finds what changed and fixes the pages it affects.</p>
+      <dl class="facts">
+        <dt>It reads</dt><dd>What changed in your sources since the last run.</dd>
+        <dt>You get</dt><dd>The affected pages rewritten, and a plain-language entry in changelog.md. Notes your team marked as its own are kept.</dd>
+      </dl>
+    </div>
+    <div class="win">
+      <div class="name">your AI tool</div>
+<pre tabindex="0"><code><i># how far behind is the knowledge base?</i>
+<b>/gravity</b> my-project --check
+
+<i># show the plan, change nothing</i>
+<b>/gravity</b> my-project --dry-run
+
+<i># update it</i>
+<b>/gravity</b> my-project</code></pre>
+    </div>
+  </section>
+
+  <section class="part" id="universe" aria-labelledby="h-universe">
+    <div>
+      <h2 id="h-universe"><b>universe</b> lets everyone ask</h2>
+      <p>An AI agent for every project, in the browser, for people who don't use a coding tool. You never set one up by hand:</p>
+      <ol class="flow">
+        <li>/bigbang finishes a project and tells universe about it.</li>
+        <li>universe creates an agent for that project.</li>
+        <li>Anyone opens universe, picks the project and asks.</li>
+      </ol>
+      <p>When /gravity updates a project, its agent is updated too. Answers come with sources: click one to open the page or the lines of code behind it.</p>
+      <p class="dim">universe is early: 0.1.0 is its first release.</p>
+    </div>
+    <div class="win">
+      <div class="name">what people ask it</div>
+<pre class="wraps" tabindex="0"><code><i># engineer</i>
+<b>&gt;</b> Which services does checkout call, and in what order?
+
+<i># product owner</i>
+<b>&gt;</b> What does shipping cost, and where is that decided?
+
+<i># sales</i>
+<b>&gt;</b> Can customers pay in their own currency?
+
+<i># support</i>
+<b>&gt;</b> What happens to an order when the payment fails?
+
+<i># new joiner</i>
+<b>&gt;</b> How do I run this on my machine?</code></pre>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="h-know">
+    <h2 id="h-know"><b>Good</b> to know</h2>
+    <ul class="plain">
+      <li>bigbang, gravity and universe are open source under Apache-2.0.</li>
+      <li>bigbang only reads your sources. It never changes them, and it removes secrets from what it writes.</li>
+      <li>Your AI tool's model reads your code, so use a tool and model your company allows for it.</li>
+      <li>Tested end to end in Claude Code and GitHub Copilot. OpenAI Codex and Cursor are untested so far.</li>
+    </ul>
+  </section>
+</div>
+
+<div class="panel" id="try-bigbang">
+  <div class="guide">
+    <h2><b>Try</b> bigbang</h2>
+    <p class="intro">You need an AI coding tool that supports SKILL.md skills, such as Claude Code or GitHub Copilot, plus git and <a href="https://nodejs.org">Node.js</a> 18 or later. These steps use a public demo project, so you don't need your own code.</p>
+    <ol class="steps">
+      <li><p>In a terminal, install the skills into a new folder. This adds both /bigbang and /gravity.</p>
+        <div class="cmd sh"><pre data-p="$&#10;$&#10;$" tabindex="0"><code>mkdir knowledge-hub
+cd knowledge-hub
+npx bigbang-kb init</code></pre></div></li>
+      <li><p>Save this as projects/online-boutique/T0.yaml in that folder.</p>
+        <p class="more">This file tells bigbang which project to read, and where its sources are.</p>
+        <div class="cmd"><pre tabindex="0"><code>bigbang: 1
+project:
+  name: Online Boutique
+sources:
+  project:
+    microservices-demo: https://github.com/GoogleCloudPlatform/microservices-demo.git
+knowledgebase:
+  depth: quick</code></pre></div></li>
+      <li><p>Open your AI tool in knowledge-hub and run bigbang.</p>
+        <p class="more">It reads the project and creates two things: the knowledge base, and a skill named after your project. That skill is your project's own assistant.</p>
+        <div class="cmd sh"><pre data-p=">" tabindex="0"><code>/bigbang online-boutique</code></pre></div></li>
+      <li><p>Ask your project's assistant.</p>
+        <p class="more">Here it's called /online-boutique. It has the project's full knowledge base as context, and answers with sources.</p>
+        <div class="cmd sh"><pre class="wraps" data-p=">" tabindex="0"><code>/online-boutique what happens when a customer checks out?</code></pre></div></li>
+    </ol>
+    <h3 class="after">Your own project</h3>
+    <p>Let bigbang draft the T0.yaml from a repo, then check it before you run /bigbang.</p>
+    <div class="cmd sh"><pre class="wraps" data-p=">" tabindex="0"><code>/bigbang init https://github.com/my-org/my-app</code></pre></div>
+    <p class="dim">A run reads a lot of files and uses your AI tool's tokens. Start with depth: quick.</p>
+    <p>Next: <a href="#try-universe">put it in the browser with universe</a></p>
+  </div>
+</div>
+
+<div class="panel" id="try-universe">
+  <div class="guide">
+    <h2><b>Try</b> universe</h2>
+    <p class="intro">You need <a href="https://docs.docker.com/get-docker/">Docker</a>, an API key from a model provider, and a project you've <a href="#try-bigbang">run bigbang on</a>. Anthropic is the default provider; OpenAI and local models through Ollama can be configured.</p>
+    <ol class="steps">
+      <li><p>Create a file called .env with your key in it.</p>
+        <div class="cmd"><pre tabindex="0"><code>ANTHROPIC_API_KEY=your-key</code></pre></div></li>
+      <li><p>Start universe from the same folder. It's one line, and works in any shell.</p>
+        <div class="cmd sh"><pre class="wraps" data-p="$" tabindex="0"><code><span>docker run</span> <span>-d</span> <span>--name universe</span> <span>--restart unless-stopped</span> <span>-p 127.0.0.1:4100:4100</span> <span>--env-file .env</span> <span>-v universe-data:/data</span> <span>ghcr.io/knowmatter/universe:latest</span></code></pre></div></li>
+      <li><p>In knowledge-hub, publish the projects you've already run bigbang on.</p>
+        <div class="cmd sh"><pre data-p="$" tabindex="0"><code>npx bigbang-kb announce --all</code></pre></div></li>
+      <li><p>Open <a href="http://127.0.0.1:4100">http://127.0.0.1:4100</a>, pick a project and ask.</p></li>
+    </ol>
+    <p>While universe is running, /bigbang and /gravity publish to it on their own at the end of each run.</p>
+  </div>
+</div>
+
+<div class="panel" id="github">
+  <div class="guide">
+    <h2><b>knowmatter</b>/bigbang</h2>
+    <p class="intro">bigbang, gravity and universe live in one repository.</p>
+    <div class="go"><a class="first" href="https://github.com/knowmatter/bigbang">Open on GitHub</a></div>
+    <h3 class="after">Get the code</h3>
+    <div class="cmd sh"><pre class="wraps" data-p="$" tabindex="0"><code>git clone https://github.com/knowmatter/bigbang.git</code></pre></div>
+    <h3 class="after">Where to look</h3>
+    <ul class="list">
+      <li><a href="https://github.com/knowmatter/bigbang/tree/main/skills">skills/</a><span>/bigbang and /gravity</span></li>
+      <li><a href="https://github.com/knowmatter/bigbang/tree/main/universe">universe/</a><span>the web app, with setup, updates and backups</span></li>
+      <li><a href="https://github.com/knowmatter/bigbang/blob/main/docs/t0.md">docs/t0.md</a><span>every setting in T0.yaml</span></li>
+      <li><a href="https://github.com/knowmatter/bigbang/blob/main/docs/commands.md">docs/commands.md</a><span>every command and option</span></li>
+      <li><a href="https://github.com/knowmatter/demo-online-boutique">demo-online-boutique</a><span>a finished knowledge base, in its own repository</span></li>
+    </ul>
+    <p>It's early. If something breaks, <a href="https://github.com/knowmatter/bigbang/issues/new?template=bang-report.yml">tell us what happened</a>.</p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="page">
+    <span>knowmatter</span>
+    <nav aria-label="Links">
+      <a href="https://github.com/knowmatter/bigbang">GitHub</a>
+      <a href="https://www.npmjs.com/package/bigbang-kb">npm</a>
+      <a href="https://youtu.be/d5k4PnLPwe8">Video, 2 min</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Tabs. Without JavaScript they are links to sections further down the page.
+  var bar = document.querySelector('.tabs'), tabs = [].slice.call(bar.children);
+  var panels = [].slice.call(document.querySelectorAll('.panel'));
+  bar.setAttribute('role', 'tablist');
+  tabs.forEach(function (t) {
+    var id = t.hash.slice(1);
+    t.id = 'tab-' + id; t.setAttribute('role', 'tab'); t.setAttribute('aria-controls', id);
+    var p = document.getElementById(id);
+    p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', t.id);
+  });
+  function show() {
+    var target = document.getElementById(location.hash.slice(1)) || panels[0];
+    var panel = target.closest('.panel') || panels[0];
+    panels.forEach(function (p) { p.classList.toggle('on', p === panel); });
+    tabs.forEach(function (t) {
+      var on = t.hash === '#' + panel.id;
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+    });
+    if (target === panel || target === panels[0]) window.scrollTo(0, 0); else target.scrollIntoView();
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    if (location.hash !== a.hash) history.pushState(null, '', a.hash);
+    show();
+  });
+  bar.addEventListener('keydown', function (e) {
+    var step = { ArrowRight: 1, ArrowLeft: -1 }[e.key], i = tabs.indexOf(document.activeElement);
+    if (!step || i < 0) return;
+    var t = tabs[(i + step + tabs.length) % tabs.length];
+    t.click(); t.focus();
+  });
+  addEventListener('popstate', show);
+  show();
+
+  // Copy buttons. Prompts are drawn with CSS, so they are never copied.
+  if (navigator.clipboard) document.querySelectorAll('.cmd').forEach(function (box) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = 'copy';
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(box.querySelector('code').textContent).then(function () { b.textContent = 'copied'; }, function () { b.textContent = 'failed'; });
+      setTimeout(function () { b.textContent = 'copy'; }, 1500);
+    });
+    box.appendChild(b);
+  });
+})();
+</script>
+</body>
+</html>
