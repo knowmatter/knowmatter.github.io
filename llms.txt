@@ -30,7 +30,7 @@ cd knowledge-hub
 npx bigbang-kb init
 ```
 
-Then write `projects/<name>/T0.yaml`, or let `/bigbang init <repo url>` draft it, and run `/bigbang <name>` in the AI tool.
+Then write `projects/<name>/T0.yaml`, or let `/bigbang init <source> [<source> ...]` draft it from one or more repos, folders or wiki pages, and run `/bigbang <name>` in the AI tool.
 
 universe (needs Docker and a model provider's API key in `.env`):
 
@@ -41,10 +41,9 @@ docker run -d --name universe --restart unless-stopped -p 127.0.0.1:4100:4100 --
 ## Facts
 
 - License: Apache-2.0 for bigbang, gravity and universe. Free to use.
-- Runs on your own machines. bigbang works inside your AI tool, so that tool's model reads your code.
+- Runs on your own machines. bigbang works inside your AI tool and uses the model your company already approved.
 - bigbang only reads sources, never changes them, and removes secrets from what it writes.
 - Tested end to end in Claude Code and GitHub Copilot. OpenAI Codex and Cursor are untested so far.
-- Early stage: universe 0.1.0 is its first release.
 
 ## Links
 
