@@ -177,7 +177,7 @@
       <p>universe is a web app you host yourself. It's optional: /bigbang and /gravity work without it.</p>
     </div>
     <div class="win">
-      <div class="name">how-it-fits.txt</div>
+      <div class="name">overview</div>
 <pre class="map" tabindex="0" role="img" aria-label="Your repos, docs, wikis, API specs, configs and other sources go into /bigbang, which writes a knowledge base. /gravity updates it. The knowledge base feeds your AI tool, where you ask /my-project, and universe, where anyone asks in the browser.">
 repos  docs  wikis  API specs  configs  etc.
 <i>  |      |     |        |         |       |
@@ -223,7 +223,6 @@ repos  docs  wikis  API specs  configs  etc.
 <i>|   `-- </i>changelog.md         <i># what changed, and when</i>
 <i>`-- </i>skills/online-boutique/  <i># the assistant</i></code></pre>
       </div>
-      <p>Every fact in these pages names its source: <a class="cite" href="https://github.com/GoogleCloudPlatform/microservices-demo/blob/d2e4dbd/src/shippingservice/quote.go#L34-L39">[microservices-demo:src/shippingservice/quote.go#L34-L39]</a></p>
       <p>This is what bigbang wrote for Google's Online Boutique, a demo shop of 12 microservices. <a href="demo/online-boutique/">Read all of it</a></p>
     </div>
   </section>
@@ -257,7 +256,7 @@ repos  docs  wikis  API specs  configs  etc.
       <ol class="flow">
         <li>/bigbang finishes a project and tells universe about it.</li>
         <li>universe creates an agent for that project.</li>
-        <li>Anyone opens universe, picks the project and asks.</li>
+        <li>Anyone opens universe, picks the agent and asks.</li>
       </ol>
       <p>When /gravity updates a project, its agent is updated too. Answers come with sources: click one to open the page or the lines of code behind it.</p>
       <p class="dim">universe is early: 0.1.0 is its first release.</p>
@@ -286,7 +285,7 @@ repos  docs  wikis  API specs  configs  etc.
     <ul class="plain">
       <li>bigbang, gravity and universe are open source under Apache-2.0.</li>
       <li>bigbang only reads your sources. It never changes them, and it removes secrets from what it writes.</li>
-      <li>Your AI tool's model reads your code, so use a tool and model your company allows for it.</li>
+      <li>/bigbang and /gravity run inside your AI tool and use the model your company already approved.</li>
       <li>Tested end to end in Claude Code and GitHub Copilot. OpenAI Codex and Cursor are untested so far.</li>
     </ul>
   </section>
