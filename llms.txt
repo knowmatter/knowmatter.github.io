@@ -54,6 +54,7 @@ docker run -d --name universe --restart unless-stopped -p 127.0.0.1:4100:4100 --
 - [How it works](https://github.com/knowmatter/bigbang/blob/main/docs/how-it-works.md)
 - [npm package](https://www.npmjs.com/package/bigbang-kb)
 - [Video, 2 minutes](https://youtu.be/d5k4PnLPwe8)
+- Contact: hello@knowmatter.dev
 
 ## Example
 
